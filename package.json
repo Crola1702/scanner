@@ -1,0 +1,12 @@
+{
+  "name": "scanner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Escáner de documentos: PWA local, sin anuncios ni dependencias",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "stamp": "node scripts/stamp.mjs",
+    "test": "node --test"
+  }
+}
